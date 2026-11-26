@@ -25,7 +25,7 @@ import {
 } from "./chunk-YRHWIA2M.js";
 import {
   UserService
-} from "./chunk-UKQX5KCK.js";
+} from "./chunk-7KLAQDU2.js";
 import {
   AuthService
 } from "./chunk-NYFHXPBM.js";
@@ -44,7 +44,7 @@ import {
 } from "./chunk-KC2EVZ25.js";
 import {
   environment
-} from "./chunk-WYW2S4QW.js";
+} from "./chunk-I75W5QGR.js";
 import {
   DomRendererFactory2,
   Meta,
@@ -4571,7 +4571,7 @@ var routes = [
       {
         path: "",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-O6SR35YH.js").then((m) => m.IasHomepageComponent)
+        loadComponent: () => import("./chunk-CGL4DZOA.js").then((m) => m.IasHomepageComponent)
       },
       {
         path: "about-us",
@@ -4581,22 +4581,22 @@ var routes = [
       {
         path: "contact-us",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-OAUFRCUD.js").then((m) => m.IasContactusComponent)
+        loadComponent: () => import("./chunk-QPZDE6DP.js").then((m) => m.IasContactusComponent)
       },
       {
         path: "community",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-PVPPEWQI.js").then((m) => m.IasCommunityComponent)
+        loadComponent: () => import("./chunk-CKEF55VA.js").then((m) => m.IasCommunityComponent)
       },
       {
         path: "my-posts",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-JRAP5CJV.js").then((m) => m.MyPostsComponent)
+        loadComponent: () => import("./chunk-C55WKJJ5.js").then((m) => m.MyPostsComponent)
       },
       {
         path: "post",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-BVC5D47K.js").then((m) => m.PostComponent)
+        loadComponent: () => import("./chunk-JY3SXOWW.js").then((m) => m.PostComponent)
       },
       {
         path: "caruna",
@@ -4605,22 +4605,22 @@ var routes = [
       {
         path: "all-members",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-UXXASIIT.js").then((m) => m.AllMembersComponent)
+        loadComponent: () => import("./chunk-GXFFGH52.js").then((m) => m.AllMembersComponent)
       },
       {
         path: "news-blogs",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-XJYYODM2.js").then((m) => m.NewsBlogsComponent)
+        loadComponent: () => import("./chunk-Z7QFN4S5.js").then((m) => m.NewsBlogsComponent)
       },
       {
         path: "good-governance-initiatives",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-KF52MCL3.js").then((m) => m.CaseStudiesComponent)
+        loadComponent: () => import("./chunk-PM5NTTRS.js").then((m) => m.CaseStudiesComponent)
       },
       {
         path: "read-good-governance-initiatives",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-UGBLNGHF.js").then((m) => m.ReadmoreCaseStudiesComponent)
+        loadComponent: () => import("./chunk-NT36ZFEL.js").then((m) => m.ReadmoreCaseStudiesComponent)
       },
       {
         path: "caruna",
@@ -4640,12 +4640,12 @@ var routes = [
       {
         path: "readmorenews",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-CJPPBLQQ.js").then((m) => m.ReadmoreNewsComponent)
+        loadComponent: () => import("./chunk-RFX57FFH.js").then((m) => m.ReadmoreNewsComponent)
       },
       {
         path: "readmoreblogs",
         // component:IasHomepageComponent,
-        loadComponent: () => import("./chunk-AIOIZQHO.js").then((m) => m.ReadmoreBlogsComponent)
+        loadComponent: () => import("./chunk-DIS4R3VG.js").then((m) => m.ReadmoreBlogsComponent)
       },
       {
         path: "membership",
@@ -4698,63 +4698,63 @@ var routes = [
     path: "home",
     canActivate: [authGuard],
     data: { roles: ["admin"] },
-    loadComponent: () => import("./chunk-QIXYC44K.js").then((m) => m.DashboardLayoutComponent),
+    loadComponent: () => import("./chunk-BZ364UNW.js").then((m) => m.DashboardLayoutComponent),
     children: [
       {
         path: "",
-        loadComponent: () => import("./chunk-FHVCNDMJ.js").then((m) => m.DashboardComponent)
+        loadComponent: () => import("./chunk-JZFTNRX5.js").then((m) => m.DashboardComponent)
       },
       {
         path: "profile",
-        loadComponent: () => import("./chunk-7N2QMT4X.js").then((m) => m.ProfileInfoComponent)
+        loadComponent: () => import("./chunk-2VBOX63J.js").then((m) => m.ProfileInfoComponent)
       },
       {
         path: "publications",
-        loadComponent: () => import("./chunk-IF5W3AEE.js").then((m) => m.PublicationsComponent)
+        loadComponent: () => import("./chunk-GTMUUHC2.js").then((m) => m.PublicationsComponent)
       },
       {
         path: "blogs",
-        loadComponent: () => import("./chunk-HZ2NEO3B.js").then((m) => m.BlogsComponent)
+        loadComponent: () => import("./chunk-4UQLHZIV.js").then((m) => m.BlogsComponent)
       },
       {
         path: "news",
-        loadComponent: () => import("./chunk-KLDUQPA2.js").then((m) => m.NewsComponent)
+        loadComponent: () => import("./chunk-UCRRYJYA.js").then((m) => m.NewsComponent)
       },
       {
         path: "case-study",
-        loadComponent: () => import("./chunk-5K2M5NWC.js").then((m) => m.CaseStudiesComponent)
+        loadComponent: () => import("./chunk-B65PKY2W.js").then((m) => m.CaseStudiesComponent)
       },
       {
         path: "mom",
-        loadComponent: () => import("./chunk-BBAD5XCR.js").then((m) => m.MoMComponent)
+        loadComponent: () => import("./chunk-JC2EF4HA.js").then((m) => m.MoMComponent)
       },
       {
         path: "feedbacks",
-        loadComponent: () => import("./chunk-N7USEYIG.js").then((m) => m.FeedbacksComponent)
+        loadComponent: () => import("./chunk-LDZVQVKM.js").then((m) => m.FeedbacksComponent)
       },
       {
         path: "my-transaction",
-        loadComponent: () => import("./chunk-2FEJXI5Y.js").then((m) => m.MyTransactionComponent)
+        loadComponent: () => import("./chunk-VMO4RNEN.js").then((m) => m.MyTransactionComponent)
       },
       {
         path: "approved-user",
-        loadComponent: () => import("./chunk-KAAWRADT.js").then((m) => m.ApprovedUserComponent)
+        loadComponent: () => import("./chunk-UDX67O34.js").then((m) => m.ApprovedUserComponent)
       },
       {
         path: "pending-approval-user",
-        loadComponent: () => import("./chunk-LQWDJODS.js").then((m) => m.NotApprovedUserComponent)
+        loadComponent: () => import("./chunk-RKYS2IXG.js").then((m) => m.NotApprovedUserComponent)
       },
       {
         path: "rejected-user",
-        loadComponent: () => import("./chunk-EWDRYEHG.js").then((m) => m.RejectedUsersComponent)
+        loadComponent: () => import("./chunk-4RPDUZ27.js").then((m) => m.RejectedUsersComponent)
       },
       {
         path: "user-info",
-        loadComponent: () => import("./chunk-WVW3BMOC.js").then((m) => m.DetailedUserInfoComponent)
+        loadComponent: () => import("./chunk-GZVL43P6.js").then((m) => m.DetailedUserInfoComponent)
       },
       {
         path: "donation",
-        loadComponent: () => import("./chunk-HVFVEYTX.js").then((m) => m.DonationsComponent)
+        loadComponent: () => import("./chunk-33FGL5WU.js").then((m) => m.DonationsComponent)
       }
     ]
   },
@@ -4762,35 +4762,35 @@ var routes = [
     path: "user-home",
     canActivate: [authGuard],
     data: { roles: ["user"], statuses: ["approved"] },
-    loadComponent: () => import("./chunk-BAAWAWH5.js").then((m) => m.UserDashboardComponent),
+    loadComponent: () => import("./chunk-PIBYDG3S.js").then((m) => m.UserDashboardComponent),
     children: [
       {
         path: "",
-        loadComponent: () => import("./chunk-CBS4RGQX.js").then((m) => m.UserHomeComponent)
+        loadComponent: () => import("./chunk-U3NTDGUW.js").then((m) => m.UserHomeComponent)
       },
       {
         path: "user-profile",
-        loadComponent: () => import("./chunk-GMFAMGTP.js").then((m) => m.UserProfileComponent)
+        loadComponent: () => import("./chunk-ZUMNSUWP.js").then((m) => m.UserProfileComponent)
       },
       {
         path: "user-events",
-        loadComponent: () => import("./chunk-53TRRWSY.js").then((m) => m.UserEventsComponent)
+        loadComponent: () => import("./chunk-U2OSYNC5.js").then((m) => m.UserEventsComponent)
       },
       {
         path: "user-membership",
-        loadComponent: () => import("./chunk-RHEKHV57.js").then((m) => m.UserMembershipComponent)
+        loadComponent: () => import("./chunk-2RRPZH74.js").then((m) => m.UserMembershipComponent)
       },
       {
         path: "user-members",
-        loadComponent: () => import("./chunk-76OYMSFK.js").then((m) => m.UserMembersComponent)
+        loadComponent: () => import("./chunk-OWL554JE.js").then((m) => m.UserMembersComponent)
       },
       {
         path: "user-transactions",
-        loadComponent: () => import("./chunk-U6XBIISI.js").then((m) => m.MyTransactionsComponent)
+        loadComponent: () => import("./chunk-7EMMF7XP.js").then((m) => m.MyTransactionsComponent)
       },
       {
         path: "my-donation",
-        loadComponent: () => import("./chunk-MHOEYAR7.js").then((m) => m.UserDonationsComponent)
+        loadComponent: () => import("./chunk-MOXCSKCU.js").then((m) => m.UserDonationsComponent)
       },
       {
         path: "payment-status",
@@ -4798,11 +4798,11 @@ var routes = [
       },
       {
         path: "feedback-consultation",
-        loadComponent: () => import("./chunk-LNHE6QYI.js").then((m) => m.ConsultationComponent)
+        loadComponent: () => import("./chunk-LZY55CFO.js").then((m) => m.ConsultationComponent)
       },
       {
         path: "view-consultation",
-        loadComponent: () => import("./chunk-UZHEWJON.js").then((m) => m.ViewConsultationComponent)
+        loadComponent: () => import("./chunk-FG32FHA6.js").then((m) => m.ViewConsultationComponent)
       }
     ]
   },
@@ -4810,27 +4810,27 @@ var routes = [
     path: "state-dashboard",
     canActivate: [authGuard],
     data: { roles: ["state_association_admin"], statuses: ["approved"] },
-    loadComponent: () => import("./chunk-CBWGKE6C.js").then((m) => m.StateDashboardLayoutComponent),
+    loadComponent: () => import("./chunk-PAXDVTYZ.js").then((m) => m.StateDashboardLayoutComponent),
     children: [
       {
         path: "",
-        loadComponent: () => import("./chunk-Y2JINZRV.js").then((m) => m.StateAboutUsComponent)
+        loadComponent: () => import("./chunk-MDWG2I7D.js").then((m) => m.StateAboutUsComponent)
       },
       {
         path: "state-news",
-        loadComponent: () => import("./chunk-ACSQFPNL.js").then((m) => m.StateNewsComponent)
+        loadComponent: () => import("./chunk-S7BXUXHC.js").then((m) => m.StateNewsComponent)
       },
       {
         path: "state-events",
-        loadComponent: () => import("./chunk-SUZBI4KN.js").then((m) => m.StateEventsComponent)
+        loadComponent: () => import("./chunk-VFMWNQI5.js").then((m) => m.StateEventsComponent)
       },
       {
         path: "state-office-bearers",
-        loadComponent: () => import("./chunk-HILHGT4X.js").then((m) => m.StateOfficeBearersComponent)
+        loadComponent: () => import("./chunk-JIXNXG4Y.js").then((m) => m.StateOfficeBearersComponent)
       },
       {
         path: "state-gallery",
-        loadComponent: () => import("./chunk-YL2KNBOX.js").then((m) => m.StateGalleryComponent)
+        loadComponent: () => import("./chunk-ATL7ZJFR.js").then((m) => m.StateGalleryComponent)
       }
     ]
   },
